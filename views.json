@@ -1,0 +1,505 @@
+{
+  "hero": {
+    "size": [1280, 900],
+    "distance": 5.95,
+    "yaw": 0.12,
+    "pitch": 0.12,
+    "target": [0.0, 0.42, -0.08],
+    "fov": 1.32,
+    "progress": 0.0
+  },
+  "hero-exploded": {
+    "size": [1280, 900],
+    "distance": 6.40,
+    "yaw": 0.22,
+    "pitch": 0.15,
+    "target": [0.0, 0.42, -0.08],
+    "fov": 1.28,
+    "progress": 0.92
+  },
+  "emblem": {
+    "size": [512, 512],
+    "distance": 1.88,
+    "yaw": 0.0,
+    "pitch": 0.02,
+    "target": [0.0, 1.72, -0.96],
+    "fov": 1.28,
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap",
+      "dip_tube_flacon","dip_tube_atom","glass_flacon_foot","glass_flacon_body","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "guidance-46": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": 0.24,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "progress": 0.0,
+    "colors": {
+      "liquid_flacon": "#D28B2A",
+      "label_flacon_face": "#2B1420",
+      "cap_flacon_body": "#D9AE57",
+      "glass_flacon_body": "#F8EFE0",
+      "glass_flacon_foot": "#F3E6CE"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "narciso-rouge": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": -0.22,
+    "pitch": 0.11,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "progress": 0.0,
+    "colors": {
+      "liquid_flacon": "#A6263A",
+      "label_flacon_face": "#561322",
+      "cap_flacon_body": "#B52C40",
+      "cap_flacon_ring": "#E2B967",
+      "cap_flacon_crown": "#E8C678",
+      "glass_flacon_body": "#F4D5D9",
+      "glass_flacon_foot": "#ECC3CA"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "lady-sweet": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": 0.20,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#DA788E",
+      "label_flacon_face": "#F4DFE3",
+      "cap_flacon_body": "#D9A09A",
+      "cap_flacon_ring": "#E8C3B8",
+      "glass_flacon_body": "#FAF0F2",
+      "glass_flacon_foot": "#F3DFE4"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "noir-almajed": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": -0.25,
+    "pitch": 0.10,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#23252C",
+      "label_flacon_face": "#101216",
+      "cap_flacon_body": "#1C1F26",
+      "glass_flacon_body": "#8B919E",
+      "glass_flacon_foot": "#5F6570"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "rannat-khalkhal": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": 0.22,
+    "pitch": 0.13,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#23366B",
+      "label_flacon_face": "#0D1730",
+      "cap_flacon_body": "#1A2952",
+      "glass_flacon_body": "#CBD7EE",
+      "glass_flacon_foot": "#A8B9DC"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "gissah-imperial": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": 0.26,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#1E5180",
+      "label_flacon_face": "#0E2842",
+      "cap_flacon_body": "#C09446",
+      "glass_flacon_body": "#C8DDF0",
+      "glass_flacon_foot": "#A9CBE8"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "gissah-hudson": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": -0.22,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#246B58",
+      "label_flacon_face": "#0F3128",
+      "cap_flacon_body": "#BFA054",
+      "glass_flacon_body": "#CDE6DE",
+      "glass_flacon_foot": "#B2D8CC"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "gissah-one": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": 0.22,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#A65B25",
+      "label_flacon_face": "#2E1A0E",
+      "cap_flacon_body": "#C79B4C",
+      "glass_flacon_body": "#F3E1CD",
+      "glass_flacon_foot": "#E9CAA9"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "gissah-luna": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": -0.20,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#D7C2A0",
+      "label_flacon_face": "#EFE9DC",
+      "cap_flacon_body": "#E3C884",
+      "glass_flacon_body": "#FBF7EF",
+      "glass_flacon_foot": "#F3ECE0"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "shour-almajed": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": 0.20,
+    "pitch": 0.11,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#7F4D2A",
+      "label_flacon_face": "#2B190E",
+      "cap_flacon_body": "#AE8540",
+      "glass_flacon_body": "#EADACA",
+      "glass_flacon_foot": "#DCC2A9"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "swy-parfum": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": -0.24,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#6E3219",
+      "label_flacon_face": "#1C1412",
+      "cap_flacon_body": "#2F2B28",
+      "glass_flacon_body": "#DFC8B6",
+      "glass_flacon_foot": "#CEAC92"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "swy-amber": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": 0.25,
+    "pitch": 0.12,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#C9751F",
+      "label_flacon_face": "#3B1E0D",
+      "cap_flacon_body": "#8B6334",
+      "glass_flacon_body": "#F3DEC0",
+      "glass_flacon_foot": "#E7C596"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "parisio-rouge": {
+    "size": [600, 600],
+    "distance": 3.78,
+    "yaw": -0.22,
+    "pitch": 0.11,
+    "target": [0.0, 0.28, 0.14],
+    "fov": 1.25,
+    "colors": {
+      "liquid_flacon": "#8F1D2C",
+      "label_flacon_face": "#2B0C13",
+      "cap_flacon_body": "#C8A050",
+      "glass_flacon_body": "#EFCAD0",
+      "glass_flacon_foot": "#E4AEB7"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap","dip_tube_atom","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "bukhoor-araisi": {
+    "size": [600, 600],
+    "distance": 2.98,
+    "yaw": -0.22,
+    "pitch": 0.20,
+    "target": [1.68, 0.04, -0.08],
+    "fov": 1.28,
+    "progress": 0.42,
+    "colors": {
+      "glass_jar_body": "#D9A95C",
+      "label_jar_band": "#DFBC68",
+      "gold_jar_dome": "#E5C36E"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap",
+      "dip_tube_flacon","dip_tube_atom","glass_flacon_foot","glass_flacon_body","glass_atom_body"
+    ]
+  },
+  "anfas-aloud": {
+    "size": [600, 600],
+    "distance": 2.98,
+    "yaw": 0.24,
+    "pitch": 0.18,
+    "target": [1.68, 0.00, -0.08],
+    "fov": 1.28,
+    "progress": 0.18,
+    "colors": {
+      "glass_jar_body": "#7F5330",
+      "gold_jar_foot": "#9B7334",
+      "gold_jar_dome": "#B78A3E",
+      "gold_jar_finial": "#D4AE5E",
+      "label_jar_band": "#21150F"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap",
+      "dip_tube_flacon","dip_tube_atom","glass_flacon_foot","glass_flacon_body","glass_atom_body"
+    ]
+  },
+  "oud-malaki": {
+    "size": [600, 600],
+    "distance": 1.55,
+    "yaw": 0.25,
+    "pitch": 0.42,
+    "target": [1.58, -0.73, 0.68],
+    "fov": 1.28,
+    "progress": 0.18,
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "atom_crimp_collar","atom_nozzle","atom_cap",
+      "dip_tube_flacon","dip_tube_atom","glass_flacon_foot","glass_flacon_body","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "swy-raw-1000g": {
+    "size": [600, 600],
+    "distance": 2.88,
+    "yaw": 0.22,
+    "pitch": 0.10,
+    "target": [-1.72, -0.08, -0.10],
+    "fov": 1.28,
+    "progress": 0.0,
+    "colors": {
+      "label_canister_wrap": "#7A4826"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "atom_crimp_collar","atom_nozzle","atom_cap",
+      "dip_tube_flacon","dip_tube_atom","glass_flacon_foot","glass_flacon_body","glass_jar_body","glass_atom_body"
+    ]
+  },
+  "bottle-413": {
+    "size": [600, 600],
+    "distance": 2.25,
+    "yaw": 0.28,
+    "pitch": 0.14,
+    "target": [-1.14, -0.26, 0.72],
+    "fov": 1.26,
+    "progress": 0.55,
+    "colors": {
+      "atom_cap": "#D5DCE3",
+      "atom_crimp_collar": "#E2E6EA"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "dip_tube_flacon","glass_flacon_foot","glass_flacon_body","glass_jar_body"
+    ]
+  },
+  "bottle-764": {
+    "size": [600, 600],
+    "distance": 2.25,
+    "yaw": -0.28,
+    "pitch": 0.16,
+    "target": [-1.14, -0.32, 0.72],
+    "fov": 1.26,
+    "progress": 0.0,
+    "colors": {
+      "atom_cap": "#1E242E",
+      "atom_crimp_collar": "#C9A14F",
+      "glass_atom_body": "#E3EAF2"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "dip_tube_flacon","glass_flacon_foot","glass_flacon_body","glass_jar_body"
+    ]
+  },
+  "bottle-765": {
+    "size": [600, 600],
+    "distance": 2.25,
+    "yaw": 0.18,
+    "pitch": 0.12,
+    "target": [-1.14, -0.28, 0.72],
+    "fov": 1.26,
+    "progress": 0.30,
+    "colors": {
+      "atom_cap": "#D5B160",
+      "atom_crimp_collar": "#E2BF6C",
+      "glass_atom_body": "#F3EDE2"
+    },
+    "omit": [
+      "plinth_lower","plinth_trim_low","plinth_upper","plinth_trim_high",
+      "emblem_backing","emblem_rim_outer","emblem_rim_inner","emblem_laurel_left","emblem_laurel_right","emblem_mabkhara_cup","emblem_mabkhara_smoke1","emblem_mabkhara_smoke2",
+      "liquid_flacon","label_flacon_frame","label_flacon_face","brass_flacon_collar",
+      "pump_flacon_stem","pump_flacon_nozzle","cap_flacon_ring","cap_flacon_body","cap_flacon_crown",
+      "gold_jar_foot","oud_jar_bed","oud_jar_chip1","oud_jar_chip2","oud_jar_chip3",
+      "label_jar_band","gold_jar_rim","gold_jar_dome","gold_jar_finial","gold_disc_coaster","disc_oud_malaki",
+      "canister_body","label_canister_wrap","canister_trim_bot","canister_trim_top","canister_neck_seal","canister_cap",
+      "dip_tube_flacon","glass_flacon_foot","glass_flacon_body","glass_jar_body"
+    ]
+  }
+}

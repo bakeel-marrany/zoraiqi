@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "catalog",
+    "click": "#nav-catalog",
+    "wait": "#product-grid",
+    "items": ["bukhoor-araisi", "guidance-46", "narciso-rouge", "swy-raw-1000g", "bottle-413"]
+  },
+  {
+    "stage": "detail",
+    "click": "#open-guidance-46",
+    "wait": "#detail-panel",
+    "items": ["guidance-46"]
+  },
+  {
+    "stage": "add-cart",
+    "click": "#detail-add-cart",
+    "wait": "#toast",
+    "items": ["guidance-46"]
+  },
+  {
+    "stage": "videos",
+    "click": "#nav-videos",
+    "wait": "#reels-grid",
+    "items": ["anfas-aloud", "emblem", "bottle-764", "bukhoor-araisi"]
+  },
+  {
+    "stage": "cart",
+    "click": "#header-cart-btn",
+    "wait": "#cart-items .cart-item",
+    "items": ["guidance-46"]
+  }
+]

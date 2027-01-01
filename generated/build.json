@@ -1,0 +1,275 @@
+{
+  "input": "product.cpp",
+  "compiler": "c++.EXE",
+  "build": "1e388313effd58f5",
+  "parts": [
+    "atom_cap",
+    "atom_crimp_collar",
+    "atom_nozzle",
+    "brass_flacon_collar",
+    "canister_body",
+    "canister_cap",
+    "canister_neck_seal",
+    "canister_trim_bot",
+    "canister_trim_top",
+    "cap_flacon_body",
+    "cap_flacon_crown",
+    "cap_flacon_ring",
+    "dip_tube_atom",
+    "dip_tube_flacon",
+    "disc_oud_malaki",
+    "emblem_backing",
+    "emblem_laurel_left",
+    "emblem_laurel_right",
+    "emblem_mabkhara_cup",
+    "emblem_mabkhara_smoke1",
+    "emblem_mabkhara_smoke2",
+    "emblem_rim_inner",
+    "emblem_rim_outer",
+    "glass_atom_body",
+    "glass_flacon_body",
+    "glass_flacon_foot",
+    "glass_jar_body",
+    "gold_disc_coaster",
+    "gold_jar_dome",
+    "gold_jar_finial",
+    "gold_jar_foot",
+    "gold_jar_rim",
+    "label_canister_wrap",
+    "label_flacon_face",
+    "label_flacon_frame",
+    "label_jar_band",
+    "liquid_flacon",
+    "oud_jar_bed",
+    "oud_jar_chip1",
+    "oud_jar_chip2",
+    "oud_jar_chip3",
+    "plinth_lower",
+    "plinth_trim_high",
+    "plinth_trim_low",
+    "plinth_upper",
+    "pump_flacon_nozzle",
+    "pump_flacon_stem"
+  ],
+  "vertices": 13227,
+  "triangles": 22944,
+  "assets": {
+    "hero.png": {
+      "sha256": "595494f3dac08cb25e6f74a69c7da4316c44504e6197b46a729fbe6c3f88067a",
+      "size": [
+        1280,
+        900
+      ],
+      "view": "hero",
+      "renderer": "engine/render.cpp"
+    },
+    "hero-exploded.png": {
+      "sha256": "35fd08926e553e31f13a24274204cbcc38c5505a26cce2597ff1516ac3ecec68",
+      "size": [
+        1280,
+        900
+      ],
+      "view": "hero-exploded",
+      "renderer": "engine/render.cpp"
+    },
+    "emblem.png": {
+      "sha256": "41ca921c1f2ec2bc764701f90d75cffb5696e6d810dfe88ece07c8833225fd1f",
+      "size": [
+        512,
+        512
+      ],
+      "view": "emblem",
+      "renderer": "engine/render.cpp"
+    },
+    "guidance-46.png": {
+      "sha256": "843c4d427c690d02074762c3147cfa79f53f40637b134b781995d3d0c955c558",
+      "size": [
+        600,
+        600
+      ],
+      "view": "guidance-46",
+      "renderer": "engine/render.cpp"
+    },
+    "narciso-rouge.png": {
+      "sha256": "428b069e0e4dfaaf5adfe88d30a6d2baa702404878a7c791550160fecc030738",
+      "size": [
+        600,
+        600
+      ],
+      "view": "narciso-rouge",
+      "renderer": "engine/render.cpp"
+    },
+    "lady-sweet.png": {
+      "sha256": "a44a6dfb955a1033497a46a00fa1cdb65b04bc8ae976f494b736e99f2ddb5273",
+      "size": [
+        600,
+        600
+      ],
+      "view": "lady-sweet",
+      "renderer": "engine/render.cpp"
+    },
+    "noir-almajed.png": {
+      "sha256": "c29cf4be4f8521726c33fe680ceecc91be85e79397a749511338bbcd0b290fc6",
+      "size": [
+        600,
+        600
+      ],
+      "view": "noir-almajed",
+      "renderer": "engine/render.cpp"
+    },
+    "rannat-khalkhal.png": {
+      "sha256": "0fd6d3bbf6919db4cd49bf14f1ee776085764296b6be3d9330bdb8ca6088f4b2",
+      "size": [
+        600,
+        600
+      ],
+      "view": "rannat-khalkhal",
+      "renderer": "engine/render.cpp"
+    },
+    "gissah-imperial.png": {
+      "sha256": "bc445ca2b351572f5164738e90eee9ae8ba924d9fa10da704b2cc5cb615dbbdf",
+      "size": [
+        600,
+        600
+      ],
+      "view": "gissah-imperial",
+      "renderer": "engine/render.cpp"
+    },
+    "gissah-hudson.png": {
+      "sha256": "a7c0660049ec83429f8471de6776da4199bf99d244959e94036e6a78437b6525",
+      "size": [
+        600,
+        600
+      ],
+      "view": "gissah-hudson",
+      "renderer": "engine/render.cpp"
+    },
+    "gissah-one.png": {
+      "sha256": "063a8d30554bf273002ac005cb89f4f771d9f6db935443048a0692c86b29132f",
+      "size": [
+        600,
+        600
+      ],
+      "view": "gissah-one",
+      "renderer": "engine/render.cpp"
+    },
+    "gissah-luna.png": {
+      "sha256": "0b429870533bfb35ab3afbcfd21362d8719dee5082e81de6d45cdb5e58e50bdd",
+      "size": [
+        600,
+        600
+      ],
+      "view": "gissah-luna",
+      "renderer": "engine/render.cpp"
+    },
+    "shour-almajed.png": {
+      "sha256": "2b04ca846927e055cd7c730916bb51924a5b6bbb641944f7d183f9daafedf65e",
+      "size": [
+        600,
+        600
+      ],
+      "view": "shour-almajed",
+      "renderer": "engine/render.cpp"
+    },
+    "swy-parfum.png": {
+      "sha256": "f41f88f5047e5be73a6fabf5bc479ff1e36c161560197cc0f545e6c0752a039e",
+      "size": [
+        600,
+        600
+      ],
+      "view": "swy-parfum",
+      "renderer": "engine/render.cpp"
+    },
+    "swy-amber.png": {
+      "sha256": "6ee8e4878b92c5039e4c78fdbac95bbe2c251f21b9b97c7cf586ea115d161a01",
+      "size": [
+        600,
+        600
+      ],
+      "view": "swy-amber",
+      "renderer": "engine/render.cpp"
+    },
+    "parisio-rouge.png": {
+      "sha256": "fb5514740011b22bd12ad44753b56763072ddfc9204701d340ed13515174cfdd",
+      "size": [
+        600,
+        600
+      ],
+      "view": "parisio-rouge",
+      "renderer": "engine/render.cpp"
+    },
+    "bukhoor-araisi.png": {
+      "sha256": "ef867e772a3a8eb6ddfef489a8cb47067b18b8837949fc34adbd95aa2f99c4ed",
+      "size": [
+        600,
+        600
+      ],
+      "view": "bukhoor-araisi",
+      "renderer": "engine/render.cpp"
+    },
+    "anfas-aloud.png": {
+      "sha256": "cd9482fcab59b6955d0a813823048396e5ba67875855a6107b83ea8702f11c52",
+      "size": [
+        600,
+        600
+      ],
+      "view": "anfas-aloud",
+      "renderer": "engine/render.cpp"
+    },
+    "oud-malaki.png": {
+      "sha256": "4f07e8e64ba4d18f260322bc91f80533c4baf53d13a77763034f28c0a9355541",
+      "size": [
+        600,
+        600
+      ],
+      "view": "oud-malaki",
+      "renderer": "engine/render.cpp"
+    },
+    "swy-raw-1000g.png": {
+      "sha256": "fd4577135b6d3c8eaa005de3321fdb9b0875a70fc63d7ea39c99f198e780e2c1",
+      "size": [
+        600,
+        600
+      ],
+      "view": "swy-raw-1000g",
+      "renderer": "engine/render.cpp"
+    },
+    "bottle-413.png": {
+      "sha256": "ea7b0af9b1e4d7f23a62427321893fd4424f96352991f5705b118ea9db324b1c",
+      "size": [
+        600,
+        600
+      ],
+      "view": "bottle-413",
+      "renderer": "engine/render.cpp"
+    },
+    "bottle-764.png": {
+      "sha256": "c876414ee61177d5ce722768b58c79edcac865977fbfccc602e4c37bcf32005f",
+      "size": [
+        600,
+        600
+      ],
+      "view": "bottle-764",
+      "renderer": "engine/render.cpp"
+    },
+    "bottle-765.png": {
+      "sha256": "9aa37cc698bbd315b31e020a7b7738d3f2e029aaaecde8505eb13958fb7a2a86",
+      "size": [
+        600,
+        600
+      ],
+      "view": "bottle-765",
+      "renderer": "engine/render.cpp"
+    }
+  },
+  "sources": {
+    "product.cpp": "3f8a06303d3ad5548c59c58c5735d2569c64764b8a350daeafa0ab5c4ba2e3ce",
+    "views.json": "451b2e79592b7523d6eb9d44b4b62d2be2539ab82a5e622708a06f25ccd4c5af",
+    "engine/saql.hpp": "bd52d7d306eecd68bed6852d339736e5ca13988a502ab4a73f8c55cea2871a83",
+    "engine/render.cpp": "40438556a22907791d62db215a88d71eac66b24d1bd7d388a963e195c9ab8564",
+    "engine/viewer.js": "f52ecfeda68d637ddccec963c0d585f6ba3ee9377f0364250e759838e93ca84e",
+    "native.py": "8addfab9f6bd7505b5f403e679e17b2e2cd4b6487d10f85e3d1e50d6790f3074",
+    "build.py": "37249b6d17c1eef59f94e9dc3c1427c075b2a3a35f979c281bf9258f0a16a03f",
+    "generated/scene.js": "ee34c3021321a76d295ebdf007635d4f808b50b78bb4c2ef98e6d12197d27d6e"
+  }
+}
